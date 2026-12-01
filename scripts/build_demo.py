@@ -262,7 +262,7 @@ CSS = """
 .head h1{margin:24px 0 12px}
 .head .lead{max-width:56em;margin:0}
 .desk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);grid-template-areas:"in doc" "rec doc";grid-template-rows:auto 1fr;gap:20px 24px;align-items:start;margin-top:28px;scroll-margin-top:16px}
-.compose{grid-area:in;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:18px 20px}
+.compose{grid-area:in;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 20px}
 .lab{font:500 15px/1.3 var(--sans);margin:0 0 10px}
 .compose .seg{margin:0 0 12px}
 .compose .seg button{padding:0 12px;font-size:13.5px}
@@ -292,7 +292,7 @@ CSS = """
 .status{display:inline-flex;align-items:center;min-height:30px;padding:0 14px;border-radius:999px;font:500 12.5px/1 var(--mono);letter-spacing:.04em;border:1px solid var(--ink);white-space:nowrap}
 .s-posted_pass{background:var(--green-wash);border-color:var(--green-wash);color:var(--green)}
 .s-sent_to_analyst{background:var(--ink);color:var(--paper)}
-.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 20px;margin:0;padding:14px 26px;border-bottom:1px solid var(--rule);background:#fbfaf6}
+.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 20px;margin:0;padding:14px 26px;border-bottom:1px solid var(--rule);background:#f7f7f5}
 .meta dt{font-size:12.5px;color:var(--ink-2)}
 .meta dd{margin:2px 0 0;font-size:14.5px;overflow-wrap:anywhere}
 .dpad{padding:6px 26px 22px}
@@ -314,7 +314,7 @@ CSS = """
 .nar b{font-weight:500}
 .gr{margin:10px 0 0;border:1.5px dashed var(--ink);border-radius:10px;padding:8px 12px;font-size:13.5px}
 .an{margin:8px 0 0;font-size:12.5px;color:var(--ink-2)}
-.calls{border-top:1px solid var(--rule);background:#fbfaf6;padding:14px 26px 16px}
+.calls{border-top:1px solid var(--rule);background:#f7f7f5;padding:14px 26px 16px}
 .calls h3{font:500 14px/1.35 var(--sans);margin-bottom:6px}
 .calls ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .calls li{font:12.5px/1.5 var(--mono);margin:0}
@@ -329,7 +329,7 @@ CSS = """
 .prov i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--green);transform:translateY(-1px)}
 .content section{scroll-margin-top:16px}
 .steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
-.step{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:18px 20px;min-width:0}
+.step{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 20px;min-width:0}
 .step h3{margin:0 0 6px;font:400 21px/1.25 var(--serif);display:flex;gap:10px;align-items:baseline}
 .step h3 span{font:400 15px/1 var(--serif);color:var(--green);min-width:12px}
 .step p{margin:0;font-size:14.5px;color:var(--ink-2)}
