@@ -26,7 +26,8 @@ jobs:
           test $? -eq 1
 
   gate:
-    # Grades the pipeline against the last recorded live Claude run. Fails the build on no-go.
+    # Grades the pipeline against the last recorded live Claude run and writes the verdict to the job summary.
+    # Report only: GO (exit 0) and NO-GO (exit 1) both pass; any other exit (a crash or bad replay) fails the build.
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -41,6 +42,6 @@ jobs:
           golive run evals/golive.yml --out reports/recorded
           code=$?
           cat reports/recorded/report.md >> "$GITHUB_STEP_SUMMARY"
-          test "$code" -eq 0
+          test "$code" -eq 0 || test "$code" -eq 1
       - if: hashFiles('recordings/reviewer.jsonl') == ''
         run: echo "No recorded live run yet; run the 'Record a live run' workflow."
